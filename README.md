@@ -2,7 +2,7 @@
 
 ### A FHIR R4-Based Digital Health Prototype
 
-![Diabetes Educator Clinical Workspace](app.png)
+<img width="1345" height="634" alt="image" src="https://github.com/user-attachments/assets/a03ec202-844b-409c-b18f-093369dd74b5" />
 
 ## Project Overview
 
