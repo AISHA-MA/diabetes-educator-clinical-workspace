@@ -1,5 +1,11 @@
 # Diabetes Educator Clinical Workspace
 
+### A FHIR R4-Based Digital Health Prototype
+
+![Diabetes Educator Clinical Workspace](app.png)
+
+## Project Overview
+
 **A FHIR R4-Based Digital Health Prototype for Diabetes Education and Patient Management**
 
 <p align="center">
