@@ -95,9 +95,16 @@ The actual implementation of each resource depends on the current prototype func
 Screenshots demonstrating the main application interfaces will be added here.
 
 - Dashboard
+  <img width="1344" height="632" alt="image" src="https://github.com/user-attachments/assets/31423e39-6794-4a18-bccb-f533f7e1d53d" />
+
 - Patient Directory
+  <img width="1347" height="572" alt="image" src="https://github.com/user-attachments/assets/cf11d0cf-83ad-47d7-b27d-ce4c303bf294" />
+
 - Patient Clinical Profile
+  <img width="1343" height="631" alt="image" src="https://github.com/user-attachments/assets/5b48e7b7-314f-4c45-a876-9d6ad208b8b1" />
+
 - Diabetes Education Plan
+<img width="1332" height="623" alt="image" src="https://github.com/user-attachments/assets/b61a89eb-1eb8-4ba7-b1d2-856f0f9051fd" />
 
 ## Project Type and Scope
 
