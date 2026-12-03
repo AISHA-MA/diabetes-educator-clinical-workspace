@@ -1,0 +1,6 @@
+{
+  "name": "Diabetes Educator Clinical Workspace",
+  "description": "Practitioner-facing FHIR R4 clinical workspace for Diabetes Educators to manage patients, review clinical data, conduct self-management assessments, and build personalized education plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
